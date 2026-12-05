@@ -76,15 +76,9 @@ button, input, select {
 }
 
 .brand-mark {
-  width: 43px;
-  height: 43px;
-  display: grid;
-  place-items: center;
-  background: #fff;
-  border: 1px solid #E9EDF5;
-  border-radius: 13px;
-  overflow: hidden;
-  padding: 4px;
+  width: 100px;
+  height: 100px;
+  padding: 1px;
 }
 
 .brand-mark img {
@@ -928,13 +922,12 @@ button, input, select {
   gap: 22px;
 }
 
-.footer-brand .brand-mark {
-  width: 35px;
-  height: 35px;
-  border-radius: 10px;
+.brand-mark {
+  width: 70px;
+  height: 70px;
 }
 
-.footer-brand .brand-name {
+.brand-name {
   font-size: 17px;
 }
 
