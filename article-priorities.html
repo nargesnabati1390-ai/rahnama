@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="هنر اولویت‌بندی و انتخاب کاری که واقعاً باید زودتر انجام شود.">
+  <meta name="theme-color" content="#263B66">
+  <title>وقتی همه‌چیز مهم است، از کجا شروع کنیم؟ | ره‌نما</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    :root {
+      --article-navy: #263B66;
+      --article-violet: #7775B9;
+      --article-blue: #B9DDF2;
+      --article-paper: #F7F8FC;
+      --article-text: #35415A;
+      --article-muted: #758096;
+      --article-border: #E5EAF3;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--article-paper);
+      color: var(--article-text);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      line-height: 1.9;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .article-page {
+      width: min(1180px, 90%);
+      margin: auto;
+      padding: 45px 0 75px;
+    }
+
+    .article-container {
+      width: min(900px, 100%);
+      margin: auto;
+      background: white;
+      border: 1px solid rgba(229, 234, 243, 0.8);
+      border-radius: 25px;
+      padding: 48px 58px;
+      box-shadow: 0 18px 55px rgba(38, 59, 102, 0.07);
+    }
+
+    .article-breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 32px;
+      color: var(--article-muted);
+      font-size: 12px;
+    }
+
+    .article-breadcrumb a:hover { color: var(--article-violet); }
+
+    .article-heading { margin-bottom: 28px; }
+
+    .article-category {
+      display: inline-block;
+      color: var(--article-violet);
+      background: rgba(119, 117, 185, 0.11);
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .article-title {
+      color: var(--article-navy);
+      font-size: clamp(28px, 4vw, 39px);
+      line-height: 1.65;
+      font-weight: 900;
+      margin: 0 0 12px;
+    }
+
+    .article-subtitle {
+      color: var(--article-muted);
+      font-size: 15px;
+      line-height: 2.1;
+      max-width: 700px;
+      margin: 0;
+    }
+
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: var(--article-muted);
+      font-size: 12px;
+      margin-top: 18px;
+    }
+.article-content {
+      color: var(--article-text);
+      font-size: 15px;
+      line-height: 2.35;
+    }
+
+    .article-content p {
+      margin: 0 0 20px;
+      text-align: justify;
+    }
+
+    .article-content strong {
+      color: var(--article-navy);
+      font-weight: 800;
+    }
+
+    .article-content h2 {
+      color: var(--article-navy);
+      font-size: 23px;
+      line-height: 1.8;
+      margin: 46px 0 12px;
+      font-weight: 900;
+    }
+
+    .article-content h3 {
+      color: var(--article-violet);
+      font-size: 17px;
+      line-height: 1.9;
+      margin: 0 0 8px;
+      font-weight: 800;
+    }
+
+    .title-decoration {
+      width: 52px;
+      height: 4px;
+      border-radius: 10px;
+      background: var(--article-blue);
+      margin: 10px 0 23px;
+    }
+
+    .article-intro-quote {
+      background: #F4F4FB;
+      border-right: 4px solid var(--article-violet);
+      border-radius: 14px;
+      color: var(--article-navy);
+      padding: 20px 24px;
+      margin: 26px 0;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 2.2;
+    }
+
+    .article-note {
+      background: #F0F6FB;
+      border-right: 4px solid var(--article-blue);
+      border-radius: 14px;
+      padding: 19px 22px;
+      margin: 26px 0;
+    }
+
+    .article-note p { margin: 0; }
+.info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin: 24px 0 30px;
+    }
+
+    .info-card {
+      background: #F7F8FC;
+      border: 1px solid #E9ECF5;
+      border-radius: 15px;
+      padding: 19px;
+    }
+
+    .info-card:nth-child(1) { border-top: 4px solid var(--article-navy); }
+    .info-card:nth-child(2) { border-top: 4px solid var(--article-violet); }
+    .info-card:nth-child(3) { border-top: 4px solid var(--article-blue); }
+    .info-card:nth-child(4) { border-top: 4px solid #C8C9D9; }
+
+    .info-card p {
+      font-size: 13px;
+      line-height: 2.1;
+      margin: 0;
+      text-align: right;
+    }
+
+    .technique {
+      border: 1px solid #E9ECF4;
+      border-radius: 17px;
+      padding: 21px 23px;
+      margin: 19px 0;
+      background: white;
+      box-shadow: 0 7px 22px rgba(38, 59, 102, 0.035);
+    }
+
+    .technique-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .technique-number {
+      display: inline-flex;
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: rgba(119, 117, 185, 0.13);
+      color: var(--article-violet);
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .technique p:last-child { margin-bottom: 0; }
+
+    .technique-example {
+      background: #F3F6FA;
+      border-radius: 11px;
+      padding: 12px 15px;
+      margin-top: 13px;
+      color: var(--article-navy);
+      font-size: 13px;
+      line-height: 2.1;
+    }
+
+    .article-exercise {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #263B66, #7775B9);
+      color: white;
+      border-radius: 19px;
+      padding: 27px 29px;
+      margin: 38px 0;
+    }
+
+    .article-exercise h2 {
+      color: white;
+      margin: 0 0 12px;
+      font-size: 21px;
+    }
+
+    .article-exercise p { color: #F0F2FA; }
+
+    .article-exercise ol,
+    .article-exercise ul {
+      padding-right: 22px;
+      margin: 12px 0 18px;
+      color: #F5F6FC;
+    }
+
+    .article-exercise li { margin-bottom: 8px; }
+
+    .exercise-example {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 14px 17px;
+      color: white;
+    }
+
+    .article-connection {
+      background: linear-gradient(135deg, #EAF4FB, #F0EDFA);
+      border: 1px solid #E5EAF4;
+      border-radius: 18px;
+      padding: 24px;
+      margin: 38px 0;
+    }
+
+    .article-connection h2 {
+      margin: 0 0 10px;
+      color: var(--article-navy);
+      font-size: 21px;
+    }
+
+    .article-connection p { margin-bottom: 12px; }
+
+    .article-connection-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--article-violet);
+      color: white;
+      padding: 11px 19px;
+      border-radius: 10px;
+      margin-top: 7px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .article-connection-link:hover {
+      background: var(--article-navy);
+      transform: translateY(-2px);
+    }
+
+    .article-sources {
+      border-top: 1px solid var(--article-border);
+      margin-top: 48px;
+      padding-top: 24px;
+    }
+
+    .article-sources h2 {
+      color: var(--article-navy);
+      font-size: 19px;
+      margin: 0 0 12px;
+    }
+
+    .article-sources ol { padding-right: 21px; }
+
+    .article-sources li {
+      color: var(--article-muted);
+      font-size: 12px;
+      line-height: 2.2;
+      margin-bottom: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .article-sources a { color: var(--article-violet); }
+    .article-sources a:hover { text-decoration: underline; }
+
+    .article-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--article-violet);
+      font-size: 13px;
+      font-weight: 800;
+      margin-top: 30px;
+    }
+
+    .article-back:hover { color: var(--article-navy); }
+
+    
+
+    
+
+    
+    
+
+    @media (max-width: 750px) {
+      
+
+      
+      
+      
+      
+      .article-page { padding: 25px 0 50px; }
+      .article-container { padding: 32px 28px 40px; }
+      .article-title { font-size: 29px; }
+      .article-content { font-size: 14px; line-height: 2.3; }
+      .article-content h2 { font-size: 21px; margin-top: 38px; }
+      .article-exercise { padding: 23px; }
+      
+    }
+
+    @media (max-width: 520px) {
+      
+
+      
+      
+      
+      .article-page { width: 94%; padding-top: 17px; }
+      .article-container { padding: 24px 18px 30px; border-radius: 18px; }
+      .article-title { font-size: 25px; }
+      .article-subtitle { font-size: 13px; }
+      .article-meta { gap: 9px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .technique { padding: 18px; }
+}
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- Header: هماهنگ با ساختار مقاله‌ی اول -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="planner.html">برنامه‌ریز</a>
+        <a class="active" href="index.html#magazine">مجله</a>
+        <a href="index.html#algorithm">الگوریتم</a>
+      </nav>
+
+      <a class="header-cta" href="planner.html">برنامه‌ریز من <span>←</span></a>
+    </div>
+  </header>
+
+  <main class="article-page">
+    <article class="article-container">
+      <div class="article-breadcrumb">
+        <a href="index.html">صفحه اصلی</a>
+        <span aria-hidden="true">←</span>
+        <a href="index.html#magazine">مجله ره‌نما</a>
+        <span aria-hidden="true">←</span>
+        <span>مدیریت زمان</span>
+      </div>
+
+      <header class="article-heading">
+        <span class="article-category">مدیریت زمان</span>
+
+        <h1 class="article-title">وقتی همه‌چیز مهم است، از کجا شروع کنیم؟</h1>
+
+        <p class="article-subtitle">هنر اولویت‌بندی؛ چطور از میان انبوه کارها، قدم بعدی را پیدا کنیم؟</p>
+
+        <div class="article-meta">
+          <span>مجله‌ی ره‌نما</span>
+          <span>زمان مطالعه: حدود ۶ دقیقه</span>
+        </div>
+      </header>
+
+      <img
+        class="article-cover"
+        src="assets/article-priorities.png"
+        alt="مسیرهای مختلف و انتخاب یک مسیر برای شروع">
+
+      <div class="article-content">
+
+        <div class="article-intro-quote">
+          گاهی مشکل ما کمبود وقت نیست؛ مشکل این است که نمی‌دانیم کدام کار باید زودتر انجام شود. وقتی چندین وظیفه هم‌زمان منتظر ما هستند، انتخاب اولین قدم می‌تواند از خودِ انجام دادن کارها دشوارتر شود.
+        </div>
+
+        <p>
+          تصور کن چند تکلیف برای انجام دادن داری، یک آزمون نزدیک است،
+          باید جزوه‌هایت را مرتب کنی و از طرفی چند کار شخصی هم عقب افتاده‌اند.
+          همه‌ی آن‌ها در ذهنت حضور دارند و هرکدام انگار می‌گویند: «اول من!»
+        </p>
+
+        <p>
+          در چنین شرایطی ممکن است سراغ کاری بروی که ساده‌تر است، زودتر به چشمت
+          می‌آید یا بیشتر نگرانت می‌کند؛ نه لزوماً کاری که واقعاً اهمیت بیشتری دارد.
+        </p>
+
+        <p>
+          اینجاست که <strong>اولویت‌بندی</strong> به کمکمان می‌آید.
+          اولویت‌بندی یعنی تصمیم بگیریم با توجه به اهمیت، فوریت و زمان در دسترس،
+          کدام کار باید زودتر توجه ما را دریافت کند.
+        </p>
+
+        <h2>چرا وقتی همه‌چیز مهم است، انتخاب سخت می‌شود؟</h2>
+        <div class="title-decoration"></div>
+
+        <p>
+          وقتی چند کار را هم‌زمان در ذهن نگه می‌داریم، ممکن است همه‌ی آن‌ها
+          به یک اندازه بزرگ و فوری به نظر برسند. در نتیجه، به‌جای تصمیم گرفتن،
+          مدام بین کارها جابه‌جا می‌شویم.
+        </p>
+
+        <p>
+          گاهی هم کارهای کوچک و فوری توجه ما را می‌گیرند؛ چون سریع می‌توانیم
+          تمامشان کنیم. اما کارهای مهم‌تری که به زمان و برنامه‌ریزی نیاز دارند،
+          همچنان عقب می‌مانند.
+        </p>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/priorities-overwhelm.png"
+            alt="تصویر نمادین از شلوغی کارها و دشواری انتخاب اولویت">
+          <figcaption>
+            زیاد بودن کارها به این معنی نیست که همه‌ی آن‌ها باید همین حالا انجام شوند.
+          </figcaption>
+        </figure>
+
+        <div class="article-note">
+          <p>
+            <strong>یک نکته‌ی مهم:</strong>
+            مهم بودن و فوری بودن یک مفهوم نیستند. ممکن است کاری بسیار مهم باشد،
+            اما هنوز برای انجام آن چند روز فرصت داشته باشیم. برعکس، ممکن است
+            کاری فوری به نظر برسد، اما تأثیر چندانی بر هدف‌های اصلی ما نداشته باشد.
+          </p>
+        </div>
+
+        <h2>اولویت واقعی را چطور تشخیص بدهیم؟</h2>
+        <div class="title-decoration"></div>
+
+        <p>برای شروع، هر کار را با دو سؤال بررسی کن:</p>
+
+        <p>
+          <strong>۱. چقدر مهم است؟</strong>
+          انجام این کار چه تأثیری بر هدف‌ها و نتیجه‌ی نهایی من دارد؟
+        </p>
+
+        <p>
+          <strong>۲. چقدر فوری است؟</strong>
+          چقدر تا زمان تحویل یا موعد انجام آن باقی مانده است؟
+        </p>
+
+        <p>ترکیب این دو سؤال، یک روش ساده برای دسته‌بندی کارها به ما می‌دهد:</p>
+
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>مهم و فوری</h3>
+            <p>کارهایی که هم اثر زیادی دارند و هم زمان انجامشان نزدیک است. بهتر است در اولویت نخست قرار بگیرند.</p>
+          </div>
+
+          <div class="info-card">
+            <h3>مهم، اما غیرفوری</h3>
+            <p>کارهایی که برای هدف‌های بلندمدت ارزشمندند، اما هنوز مهلت زیادی دارند. برایشان زمان مشخص تعیین کن.</p>
+          </div>
+
+          <div class="info-card">
+            <h3>فوری، اما کم‌اهمیت</h3>
+            <p>کارهایی که زودتر توجه می‌خواهند، اما اثر زیادی بر هدف اصلی ندارند. آن‌ها را با دقت مدیریت کن.</p>
+          </div>
+
+          <div class="info-card">
+            <h3>نه مهم، نه فوری</h3>
+            <p>کارهایی که فعلاً ضرورتی ندارند. می‌توانی آن‌ها را به زمان دیگری موکول کنی.</p>
+          </div>
+        </div>
+
+        <p>
+          این دسته‌بندی کمک می‌کند به‌جای توجه صرف به شلوغی فهرست، درباره‌ی ارزش
+          و زمان هر کار فکر کنیم. البته لازم نیست همه‌ی کارها را همیشه با دقت
+          ریاضی دسته‌بندی کنی؛ هدف، تصمیم‌گیری آگاهانه‌تر است.
+        </p>
+
+        <h2>۵ تکنیک برای پیدا کردن قدم بعدی</h2>
+        <div class="title-decoration"></div>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۱</span>
+            <h3>همه‌ی کارها را از ذهنت بیرون بیاور</h3>
+          </div>
+          <p>
+            تا وقتی کارها فقط در ذهنت هستند، ممکن است بزرگ‌تر و نامنظم‌تر از
+            چیزی که واقعاً هستند به نظر برسند. همه را در یک فهرست بنویس؛ حتی
+            کارهای کوچکی را که ممکن است فراموششان کنی.
+          </p>
+          <div class="technique-example">
+            مثال: حل تمرین ریاضی، مرور علوم، آماده کردن تحقیق، مرتب کردن جزوه‌ها
+            و پاسخ دادن به یک پیام.
+          </div>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۲</span>
+            <h3>به مهلت‌ها نگاه کن، نه فقط احساس فوریت</h3>
+          </div>
+          <p>
+            بعضی کارها فقط به این دلیل فوری به نظر می‌رسند که مدام به آن‌ها فکر
+            می‌کنیم. تاریخ تحویل هر کار را مشخص کن و ببین واقعاً کدام مهلت نزدیک‌تر است.
+          </p>
+          <div class="technique-example">
+            مثال: اگر تحقیق سه روز دیگر تحویل داده می‌شود، اما مرتب کردن میز
+            مهلت مشخصی ندارد، احتمالاً تحقیق باید زودتر در برنامه قرار بگیرد.
+          </div>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۳</span>
+            <h3>ارزش هر کار را با نتیجه‌اش بسنج</h3>
+          </div>
+          <p>
+            از خودت بپرس: «اگر این کار را انجام بدهم، چه چیزی بهتر می‌شود؟»
+            کاری که تأثیر بیشتری بر یادگیری، مسئولیت‌ها یا هدف اصلی‌ات دارد،
+            معمولاً ارزش توجه بیشتری دارد.
+          </p>
+          <div class="technique-example">
+            مثال: مرور مبحثی که هنوز خوب یاد نگرفته‌ای، ممکن است از پاک‌نویس
+            کردن جزوه‌ای که کاملاً بلدی مهم‌تر باشد.
+          </div>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۴</span>
+            <h3>زمان واقعی هر کار را تخمین بزن</h3>
+          </div>
+          <p>
+            فقط به اهمیت کار توجه نکن؛ ببین انجام آن تقریباً چقدر زمان می‌برد.
+            تخمین زمان کمک می‌کند برنامه‌ای واقع‌بینانه بسازی و چند کار سنگین
+            را بدون فاصله پشت سر هم قرار ندهی.
+          </p>
+          <div class="technique-example">
+            مثال: اگر حل یک تمرین حدود ۲۰ دقیقه طول می‌کشد، می‌توانی آن را
+            در یک بازه‌ی کوتاه‌تر قرار بدهی؛ اما برای آماده کردن یک تحقیق
+            باید زمان بیشتری کنار بگذاری.
+          </div>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۵</span>
+            <h3>فقط قدم بعدی را انتخاب کن</h3>
+          </div>
+          <p>
+            لازم نیست از همان ابتدا ترتیب تمام ساعت‌های روز را قطعی کنی.
+            ابتدا مهم‌ترین کار بعدی را مشخص کن، آن را انجام بده و سپس فهرستت
+            را دوباره بررسی کن.
+          </p>
+          <div class="technique-example">
+            اصل ساده: به‌جای پرسیدن «چطور همه‌ی این کارها را تمام کنم؟»
+            بپرس «الان کدام کار، انتخاب منطقی‌تری است؟»
+          </div>
+        </section>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/priorities-first-step.png"
+            alt="یک مسیر روشن که از میان چند انتخاب به قدم بعدی می‌رسد">
+          <figcaption>
+            لازم نیست تمام مسیر را همین حالا ببینی؛ کافی است قدم بعدی روشن باشد.
+          </figcaption>
+        </figure>
+
+        <section class="article-exercise">
+          <h2>تمرین کوتاه: فهرستت را مرتب کن</h2>
+          <p>برای چند دقیقه کارهایت را از حالت پراکنده خارج کن و به آن‌ها نظم بده.</p>
+          <ol>
+            <li>سه تا پنج کاری را که باید انجام بدهی یادداشت کن.</li>
+            <li>کنار هرکدام میزان اهمیت و زمان باقی‌مانده تا موعد انجام را بنویس.</li>
+            <li>زمان تقریبی لازم برای انجام هر کار را تخمین بزن.</li>
+            <li>یک کار را برای شروع انتخاب کن و اولین اقدامش را مشخص کن.</li>
+          </ol>
+          <div class="exercise-example">
+            <strong>نمونه:</strong>
+            اگر آزمون علوم نزدیک است و هنوز بخشی از درس را مرور نکرده‌ای،
+            ممکن است مرور همان بخش از مرتب کردن فایل‌های قدیمی مهم‌تر باشد.
+          </div>
+        </section>
+
+        <h2>قرار نیست همیشه همه‌چیز طبق برنامه پیش برود</h2>
+        <div class="title-decoration"></div>
+
+        <p>
+          برنامه قرار نیست ما را مجبور کند که در هر شرایطی به یک ترتیب ثابت
+          پایبند بمانیم. ممکن است کاری بیشتر از زمان پیش‌بینی‌شده طول بکشد،
+          مسئولیت تازه‌ای پیش بیاید یا اولویت‌ها تغییر کنند.
+        </p>
+
+        <p>
+          قرار نیست همیشه بهترین تصمیم ممکن را بگیری. گاهی شرایط تغییر می‌کند
+          و لازم است اولویت‌هایت را دوباره بررسی کنی. مهم این است که به‌جای
+          سردرگمی، دلیل انتخابت را بدانی.
+        </p>
+
+        <section class="article-connection">
+          <h2>از انتخاب تا عمل، با ره‌نما</h2>
+          <p>
+            ره‌نما برای همین طراحی شده است: کارهایت را ثبت کن، میزان اهمیت و
+            زمان تقریبی آن‌ها را مشخص کن و با مرتب‌سازی ساده‌ی اولویت‌ها،
+            تصمیم بگیر قدم بعدی چیست.
+          </p>
+          <p>
+            به‌جای اینکه همه‌ی کارها را هم‌زمان در ذهنت نگه داری،
+            آن‌ها را به یک مسیر روشن تبدیل کن.
+          </p>
+          <a href="planner.html" class="article-connection-link">
+            ورود به برنامه‌ریز ره‌نما <span aria-hidden="true">←</span>
+          </a>
+        </section>
+
+        <section class="article-sources">
+          <h2>منابع برای مطالعه‌ی بیشتر</h2>
+          <ol>
+            <li>
+              <a href="https://www.monash.edu/student-academic-success/goal-setting-and-time-management/key-time-management-skills" target="_blank" rel="noopener noreferrer">
+                Monash University — مهارت‌های مدیریت زمان و اولویت‌بندی
+              </a>
+            </li>
+            <li>
+              <a href="https://www.anu.edu.au/students/academic-skills/study-skills/time-management" target="_blank" rel="noopener noreferrer">
+                Australian National University — مدیریت زمان و مقابله با حجم زیاد کارها
+              </a>
+            </li>
+            <li>
+              <a href="https://www.port.ac.uk/" target="_blank" rel="noopener noreferrer">
+                University of Portsmouth — راهنمای مدیریت زمان و اولویت‌بندی
+              </a>
+            </li>
+          </ol>
+        </section>
+
+      </div>
+
+      <a href="index.html#magazine" class="article-back">
+        <span aria-hidden="true">←</span>
+        بازگشت به مجله‌ی ره‌نما
+      </a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <p>هر کار، یک مسیر دارد.</p>
+
+      <div class="footer-links">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="index.html#magazine">مجله</a>
+        <a href="planner.html">برنامه‌ریز</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

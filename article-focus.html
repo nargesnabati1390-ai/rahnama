@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="شناخت عوامل حواس‌پرتی و راه‌های بازگرداندن توجه به کاری که انجام می‌دهیم.">
+  <meta name="theme-color" content="#263B66">
+  <title>چرا تمرکز کردن این‌قدر سخت شده است؟ | ره‌نما</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+
+    :root {
+      --article-navy: #263B66;
+      --article-violet: #7775B9;
+      --article-blue: #B9DDF2;
+      --article-paper: #F7F8FC;
+      --article-text: #35415A;
+      --article-muted: #758096;
+      --article-border: #E5EAF3;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--article-paper);
+      color: var(--article-text);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      line-height: 1.9;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    .article-page {
+      width: min(1180px, 90%);
+      margin: auto;
+      padding: 45px 0 75px;
+    }
+
+    .article-container {
+      width: min(900px, 100%);
+      margin: auto;
+      background: white;
+      border: 1px solid rgba(229, 234, 243, 0.8);
+      border-radius: 25px;
+      padding: 48px 58px;
+      box-shadow: 0 18px 55px rgba(38, 59, 102, 0.07);
+    }
+
+    .article-breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 32px;
+      color: var(--article-muted);
+      font-size: 12px;
+    }
+
+    .article-breadcrumb a:hover { color: var(--article-violet); }
+
+    .article-heading { margin-bottom: 28px; }
+
+    .article-category {
+      display: inline-block;
+      color: var(--article-violet);
+      background: rgba(119, 117, 185, 0.11);
+      padding: 5px 15px;
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    .article-title {
+      color: var(--article-navy);
+      font-size: clamp(28px, 4vw, 39px);
+      line-height: 1.65;
+      font-weight: 900;
+      margin: 0 0 12px;
+    }
+
+    .article-subtitle {
+      color: var(--article-muted);
+      font-size: 15px;
+      line-height: 2.1;
+      max-width: 700px;
+      margin: 0;
+    }
+
+    .article-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      color: var(--article-muted);
+      font-size: 12px;
+      margin-top: 18px;
+    }
+.article-content {
+      color: var(--article-text);
+      font-size: 15px;
+      line-height: 2.35;
+    }
+
+    .article-content p {
+      margin: 0 0 20px;
+      text-align: justify;
+    }
+
+    .article-content strong {
+      color: var(--article-navy);
+      font-weight: 800;
+    }
+
+    .article-content h2 {
+      color: var(--article-navy);
+      font-size: 23px;
+      line-height: 1.8;
+      margin: 46px 0 12px;
+      font-weight: 900;
+    }
+
+    .article-content h3 {
+      color: var(--article-violet);
+      font-size: 17px;
+      line-height: 1.9;
+      margin: 0 0 8px;
+      font-weight: 800;
+    }
+
+    .title-decoration {
+      width: 52px;
+      height: 4px;
+      border-radius: 10px;
+      background: var(--article-blue);
+      margin: 10px 0 23px;
+    }
+
+    .article-intro-quote {
+      background: #F4F4FB;
+      border-right: 4px solid var(--article-violet);
+      border-radius: 14px;
+      color: var(--article-navy);
+      padding: 20px 24px;
+      margin: 26px 0;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 2.2;
+    }
+
+    .article-note {
+      background: #F0F6FB;
+      border-right: 4px solid var(--article-blue);
+      border-radius: 14px;
+      padding: 19px 22px;
+      margin: 26px 0;
+    }
+
+    .article-note p { margin: 0; }
+.info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 15px;
+      margin: 24px 0 30px;
+    }
+
+    .info-card {
+      background: #F7F8FC;
+      border: 1px solid #E9ECF5;
+      border-radius: 15px;
+      padding: 19px;
+    }
+
+    .info-card:nth-child(1) { border-top: 4px solid var(--article-navy); }
+    .info-card:nth-child(2) { border-top: 4px solid var(--article-violet); }
+    .info-card:nth-child(3) { border-top: 4px solid var(--article-blue); }
+    .info-card:nth-child(4) { border-top: 4px solid #C8C9D9; }
+
+    .info-card p {
+      font-size: 13px;
+      line-height: 2.1;
+      margin: 0;
+      text-align: right;
+    }
+
+    .technique {
+      border: 1px solid #E9ECF4;
+      border-radius: 17px;
+      padding: 21px 23px;
+      margin: 19px 0;
+      background: white;
+      box-shadow: 0 7px 22px rgba(38, 59, 102, 0.035);
+    }
+
+    .technique-heading {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .technique-number {
+      display: inline-flex;
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      background: rgba(119, 117, 185, 0.13);
+      color: var(--article-violet);
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .technique p:last-child { margin-bottom: 0; }
+
+    .technique-example {
+      background: #F3F6FA;
+      border-radius: 11px;
+      padding: 12px 15px;
+      margin-top: 13px;
+      color: var(--article-navy);
+      font-size: 13px;
+      line-height: 2.1;
+    }
+
+    .article-exercise {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #263B66, #7775B9);
+      color: white;
+      border-radius: 19px;
+      padding: 27px 29px;
+      margin: 38px 0;
+    }
+
+    .article-exercise h2 {
+      color: white;
+      margin: 0 0 12px;
+      font-size: 21px;
+    }
+
+    .article-exercise p { color: #F0F2FA; }
+
+    .article-exercise ol,
+    .article-exercise ul {
+      padding-right: 22px;
+      margin: 12px 0 18px;
+      color: #F5F6FC;
+    }
+
+    .article-exercise li { margin-bottom: 8px; }
+
+    .exercise-example {
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 14px 17px;
+      color: white;
+    }
+
+    .article-connection {
+      background: linear-gradient(135deg, #EAF4FB, #F0EDFA);
+      border: 1px solid #E5EAF4;
+      border-radius: 18px;
+      padding: 24px;
+      margin: 38px 0;
+    }
+
+    .article-connection h2 {
+      margin: 0 0 10px;
+      color: var(--article-navy);
+      font-size: 21px;
+    }
+
+    .article-connection p { margin-bottom: 12px; }
+
+    .article-connection-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--article-violet);
+      color: white;
+      padding: 11px 19px;
+      border-radius: 10px;
+      margin-top: 7px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .article-connection-link:hover {
+      background: var(--article-navy);
+      transform: translateY(-2px);
+    }
+
+    .article-sources {
+      border-top: 1px solid var(--article-border);
+      margin-top: 48px;
+      padding-top: 24px;
+    }
+
+    .article-sources h2 {
+      color: var(--article-navy);
+      font-size: 19px;
+      margin: 0 0 12px;
+    }
+
+    .article-sources ol { padding-right: 21px; }
+
+    .article-sources li {
+      color: var(--article-muted);
+      font-size: 12px;
+      line-height: 2.2;
+      margin-bottom: 8px;
+      overflow-wrap: anywhere;
+    }
+
+    .article-sources a { color: var(--article-violet); }
+    .article-sources a:hover { text-decoration: underline; }
+
+    .article-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--article-violet);
+      font-size: 13px;
+      font-weight: 800;
+      margin-top: 30px;
+    }
+
+    .article-back:hover { color: var(--article-navy); }
+
+    
+
+    
+
+    
+    
+
+    @media (max-width: 750px) {
+      
+
+      
+      
+      
+      
+      .article-page { padding: 25px 0 50px; }
+      .article-container { padding: 32px 28px 40px; }
+      .article-title { font-size: 29px; }
+      .article-content { font-size: 14px; line-height: 2.3; }
+      .article-content h2 { font-size: 21px; margin-top: 38px; }
+      .article-exercise { padding: 23px; }
+      
+    }
+
+    @media (max-width: 520px) {
+      
+
+      
+      
+      
+      .article-page { width: 94%; padding-top: 17px; }
+      .article-container { padding: 24px 18px 30px; border-radius: 18px; }
+      .article-title { font-size: 25px; }
+      .article-subtitle { font-size: 13px; }
+      .article-meta { gap: 9px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .technique { padding: 18px; }
+}
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+
+  </style>
+</head>
+
+<body>
+  <!-- Header: هماهنگ با ساختار مقاله‌ی اول -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="planner.html">برنامه‌ریز</a>
+        <a class="active" href="index.html#magazine">مجله</a>
+        <a href="index.html#algorithm">الگوریتم</a>
+      </nav>
+
+      <a class="header-cta" href="planner.html">برنامه‌ریز من <span>←</span></a>
+    </div>
+  </header>
+
+  <main class="article-page">
+    <article class="article-container">
+      <div class="article-breadcrumb">
+        <a href="index.html">صفحه اصلی</a>
+        <span aria-hidden="true">←</span>
+        <a href="index.html#magazine">مجله ره‌نما</a>
+        <span aria-hidden="true">←</span>
+        <span>تمرکز و توجه</span>
+      </div>
+
+      <header class="article-heading">
+        <span class="article-category">تمرکز و توجه</span>
+
+        <h1 class="article-title">چرا تمرکز کردن این‌قدر سخت شده است؟</h1>
+
+        <p class="article-subtitle">شناخت عوامل حواس‌پرتی و راه‌های بازگرداندن توجه به کاری که انجام می‌دهیم.</p>
+
+        <div class="article-meta">
+          <span>مجله‌ی ره‌نما</span>
+          <span>زمان مطالعه: حدود ۷ دقیقه</span>
+        </div>
+      </header>
+
+      <img
+        class="article-cover"
+        src="assets/article-focus.png"
+        alt="تصویری درباره‌ی تمرکز و بازگرداندن توجه">
+
+      <div class="article-content">
+
+        <div class="article-intro-quote">
+          تمرکز یعنی بتوانیم توجه خود را آگاهانه به کاری بسپاریم که انتخاب کرده‌ایم؛
+          حتی وقتی چیزهای دیگری برای جلب توجه ما رقابت می‌کنند.
+        </div>
+
+        <p>
+          قرار است درس بخوانی، کتاب را باز می‌کنی و چند خط جلو می‌روی.
+          ناگهان یادت می‌افتد باید پیامی را جواب بدهی. بعد گوشی را برمی‌داری،
+          یک اعلان دیگر می‌بینی و چند دقیقه بعد متوجه می‌شوی از کاری که
+          برایش نشسته بودی فاصله گرفته‌ای.
+        </p>
+
+        <p>
+          این اتفاق برای خیلی‌ها آشناست. اما چرا گاهی نگه داشتن توجه روی
+          یک کار ساده، این‌قدر دشوار می‌شود؟ برای پاسخ، باید هم محیط اطرافمان
+          را بررسی کنیم و هم شیوه‌ای را که کارهایمان را انجام می‌دهیم.
+        </p>
+
+        <h2>تمرکز دقیقاً چیست؟</h2>
+        <div class="title-decoration"></div>
+
+        <p>
+          تمرکز فقط خیره شدن به کتاب یا نشستن طولانی پشت میز نیست.
+          تمرکز یعنی توجه خود را برای مدتی به یک فعالیت مشخص اختصاص بدهیم
+          و هر بار که حواسمان منحرف شد، بتوانیم آن را به کار اصلی برگردانیم.
+        </p>
+
+        <p>
+          بنابراین حواس‌پرت شدن به معنی شکست خوردن نیست. بخشی از مهارت تمرکز،
+          تشخیص لحظه‌ی حواس‌پرتی و بازگشت آرام به کاری است که انتخاب کرده‌ایم.
+        </p>
+
+        <div class="article-note">
+          <p>
+            <strong>نکته:</strong>
+            تمرکز یک وضعیت ثابت و همیشگی نیست. میزان توجه ما با توجه به
+            خستگی، دشواری کار، محیط و شرایط روز تغییر می‌کند.
+          </p>
+        </div>
+
+        <h2>چه چیزهایی توجه ما را می‌ربایند؟</h2>
+        <div class="title-decoration"></div>
+
+        <h3>۱. وقفه‌های دیجیتال</h3>
+        <p>
+          اعلان‌ها، پیام‌ها و جابه‌جایی مداوم میان برنامه‌ها باعث می‌شوند
+          بارها از فعالیت اصلی فاصله بگیریم. حتی اگر فقط چند لحظه گوشی را
+          بررسی کنیم، ممکن است برای برگشتن به همان مرحله‌ی قبلی به زمان نیاز داشته باشیم.
+        </p>
+
+        <h3>۲. نامشخص بودن کاری که باید انجام دهیم</h3>
+        <p>
+          جمله‌هایی مثل «باید علوم بخوانم» یا «باید پروژه را تمام کنم»
+          خیلی کلی هستند. وقتی ندانیم اولین اقدام چیست، شروع کردن دشوارتر
+          می‌شود و ذهن راحت‌تر به سراغ فعالیت دیگری می‌رود.
+        </p>
+
+        <h3>۳. انجام چند کار به‌صورت هم‌زمان</h3>
+        <p>
+          ممکن است تصور کنیم با باز نگه داشتن چند کار، سریع‌تر پیش می‌رویم؛
+          اما جابه‌جایی مداوم میان فعالیت‌ها می‌تواند توجه را پراکنده کند.
+          بهتر است در هر بازه، یک کار اصلی را انتخاب کنیم.
+        </p>
+
+        <h3>۴. خستگی و نیازهای برآورده‌نشده</h3>
+        <p>
+          کم‌خوابی، گرسنگی، تشنگی یا نداشتن استراحت کافی می‌توانند حفظ توجه
+          را دشوار کنند. گاهی بهترین راه برای بهتر کار کردن، کمی استراحت
+          و رسیدگی به نیازهای اولیه است؛ نه فشار آوردن بیشتر به خودمان.
+        </p>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/focus-distractions.png"
+            alt="تصویر نمادین از عوامل حواس‌پرتی در زمان مطالعه">
+          <figcaption>
+            وقتی چند محرک هم‌زمان توجه ما را می‌خواهند، حفظ مسیر اصلی دشوارتر می‌شود.
+          </figcaption>
+        </figure>
+
+        <h2>۶ راه برای بازگرداندن توجه</h2>
+        <div class="title-decoration"></div>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۱</span>
+            <h3>کار را دقیق و کوچک تعریف کن</h3>
+          </div>
+          <p>
+            به‌جای «زیست بخوانم»، یک اقدام روشن انتخاب کن؛ مثلاً
+            «دو صفحه از گفتار اول را بخوانم و سه نکته‌ی اصلی را یادداشت کنم».
+            هرچه شروع کار واضح‌تر باشد، تصمیم‌گیری اولیه آسان‌تر می‌شود.
+          </p>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۲</span>
+            <h3>برای تمرکز یک بازه‌ی قابل‌مدیریت انتخاب کن</h3>
+          </div>
+          <p>
+            لازم نیست از ابتدا مدت طولانی کار کنی. می‌توانی با یک بازه‌ی
+            کوتاه و متناسب با شرایطت شروع کنی؛ سپس چند دقیقه استراحت داشته
+            باشی و در صورت آمادگی ادامه بدهی.
+          </p>
+          <div class="technique-example">
+            نمونه: ۲۰ دقیقه حل تمرین، سپس ۵ دقیقه فاصله گرفتن از میز.
+            این زمان‌ها قانون قطعی نیستند؛ آن‌ها را با نوع کار و شرایط خودت تنظیم کن.
+          </div>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۳</span>
+            <h3>محیط را برای کار آماده کن</h3>
+          </div>
+          <p>
+            وسایل موردنیاز را نزدیک خودت بگذار و چیزهایی را که فعلاً به آن‌ها
+            نیاز نداری کنار بگذار. اگر گوشی برای انجام کار ضروری نیست،
+            آن را از محدوده‌ی دیدت خارج کن یا اعلان‌های غیرضروری را بی‌صدا کن.
+          </p>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۴</span>
+            <h3>فقط یک کار اصلی را در هر بازه دنبال کن</h3>
+          </div>
+          <p>
+            اگر وسط مطالعه ایده یا کار دیگری به ذهنت رسید، آن را در یک برگه
+            یادداشت کن و فوراً سراغش نرو. بعداً می‌توانی در زمان مناسب
+            به فهرستت برگردی.
+          </p>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۵</span>
+            <h3>حواس‌پرتی را تشخیص بده و برگرد</h3>
+          </div>
+          <p>
+            وقتی متوجه شدی ذهنت از کار فاصله گرفته، لازم نیست خودت را سرزنش کنی.
+            فقط نامش را تشخیص بده: «حواسم رفت سمت گوشی» یا «به کار دیگری فکر کردم».
+            سپس توجهت را به قدم بعدی برگردان.
+          </p>
+        </section>
+
+        <section class="technique">
+          <div class="technique-heading">
+            <span class="technique-number">۶</span>
+            <h3>استراحت را بخشی از برنامه بدان</h3>
+          </div>
+          <p>
+            استراحت کوتاه می‌تواند به حفظ انرژی کمک کند. در فاصله‌ی استراحت،
+            کمی حرکت کن، آب بنوش یا از فضای مطالعه فاصله بگیر.
+            اگر واقعاً خسته‌ای، به زمان بیشتری برای بازیابی نیاز داری.
+          </p>
+        </section>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/focus-deep-work.png"
+            alt="تصویر فردی که در محیطی آرام با تمرکز مشغول مطالعه است">
+          <figcaption>
+            محیط ساده‌تر و هدف روشن‌تر، برگشتن به کار را آسان‌تر می‌کنند.
+          </figcaption>
+        </figure>
+
+        <section class="article-exercise">
+          <h2>تمرین کوتاه: یک بازه‌ی تمرکز بساز</h2>
+          <p>برای تجربه‌ی عملی، همین حالا یک فعالیت مشخص انتخاب کن.</p>
+          <ol>
+            <li>یک کار کوچک و روشن بنویس؛ مثلاً حل دو تمرین.</li>
+            <li>وسایل لازم را آماده و عوامل مزاحم غیرضروری را کنار بگذار.</li>
+            <li>یک بازه‌ی زمانی متناسب با شرایطت انتخاب کن.</li>
+            <li>اگر حواست پرت شد، متوجهش شو و به قدم بعدی برگرد.</li>
+            <li>در پایان بررسی کن چه چیزی به تمرکزت کمک کرد و چه چیزی مانع شد.</li>
+          </ol>
+          <div class="exercise-example">
+            <strong>هدف تمرین:</strong>
+            قرار نیست در این بازه هیچ‌وقت حواست پرت نشود؛ هدف این است
+            که آگاهانه توجهت را دوباره به کار برگردانی.
+          </div>
+        </section>
+
+        <h2>تمرکز، مهارتی برای تمرین کردن است</h2>
+        <div class="title-decoration"></div>
+
+        <p>
+          قرار نیست همیشه بتوانیم بدون وقفه و برای مدت طولانی روی یک کار بمانیم.
+          روزهای مختلف شرایط متفاوتی دارند و بعضی فعالیت‌ها هم ذاتاً دشوارترند.
+        </p>
+
+        <p>
+          به‌جای انتظار برای تمرکز کامل، کار را روشن‌تر کن، محیط را کمی ساده‌تر
+          کن و هر بار که توجهت منحرف شد، به‌آرامی به مسیر برگرد.
+          همین بازگشت‌های کوچک بخشی از تمرین تمرکز هستند.
+        </p>
+
+        <section class="article-connection">
+          <h2>برای کارهایت مسیر مشخص بساز</h2>
+          <p>
+            وقتی دقیق بدانی چه کاری را باید انجام بدهی و کدام کار در اولویت است،
+            شروع کردن و حفظ توجه آسان‌تر می‌شود. در برنامه‌ریز ره‌نما کارهایت را
+            ثبت کن و قدم بعدی را مشخص‌تر ببین.
+          </p>
+          <a href="planner.html" class="article-connection-link">
+            رفتن به برنامه‌ریز ره‌نما <span aria-hidden="true">←</span>
+          </a>
+        </section>
+
+        <section class="article-sources">
+          <h2>منابع و مطالعه‌ی بیشتر</h2>
+          <ol>
+            <li>
+              <a href="https://www.apa.org/topics/attention" target="_blank" rel="noopener noreferrer">
+                American Psychological Association — مطالب مرتبط با توجه و تمرکز
+              </a>
+            </li>
+            <li>
+              <a href="https://www.nature.com/subjects/attention" target="_blank" rel="noopener noreferrer">
+                Nature — پژوهش‌های مرتبط با توجه
+              </a>
+            </li>
+            <li>
+              <a href="https://www.nhs.uk/every-mind-matters/" target="_blank" rel="noopener noreferrer">
+                NHS — راهکارهای عمومی برای مراقبت از سلامت روان و مدیریت فشار روزمره
+              </a>
+            </li>
+          </ol>
+        </section>
+
+      </div>
+
+      <a href="index.html#magazine" class="article-back">
+        <span aria-hidden="true">←</span>
+        بازگشت به مجله‌ی ره‌نما
+      </a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <p>هر کار، یک مسیر دارد.</p>
+
+      <div class="footer-links">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="index.html#magazine">مجله</a>
+        <a href="planner.html">برنامه‌ریز</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

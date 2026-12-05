@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="چرا شروع کارها را عقب می‌اندازیم؟ با دلایل اهمال‌کاری و تکنیک‌های کاربردی برای شروع کردن آشنا شوید.">
+  <meta name="theme-color" content="#263B66">
+  <title>چرا شروع کردن را مدام به تعویق می‌اندازیم؟ | ره‌نما</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    :root {
+      --article-navy: #263B66;
+      --article-violet: #7775B9;
+      --article-blue: #B9DDF2;
+      --article-paper: #F7F8FC;
+      --article-text: #35415A;
+      --article-muted: #758096;
+      --article-border: #E5EAF3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--article-paper);
+      color: var(--article-text);
+      font-family: "Vazirmatn", Tahoma, sans-serif;
+      line-height: 1.9;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .article-page {
+      padding: 45px 0 85px;
+    }
+
+    .article-container {
+      width: min(900px, 90%);
+      margin: 0 auto;
+      background: white;
+      border: 1px solid #EDF0F6;
+      border-radius: 25px;
+      padding: 45px 65px 55px;
+      box-shadow: 0 18px 55px rgba(38, 59, 102, 0.045);
+    }
+
+    .article-breadcrumb {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 35px;
+      color: var(--article-muted);
+      font-size: 12px;
+    }
+
+    .article-breadcrumb a {
+      color: var(--article-violet);
+    }
+
+    .article-breadcrumb span {
+      color: #A8B0C1;
+    }
+
+    .article-heading {
+      margin-bottom: 25px;
+    }
+
+    .article-category {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--article-violet);
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 13px;
+    }
+
+    .article-category::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--article-violet);
+      box-shadow: 0 0 0 5px rgba(119, 117, 185, 0.12);
+    }
+
+    .article-title {
+      color: var(--article-navy);
+      font-size: clamp(30px, 4.5vw, 43px);
+      line-height: 1.65;
+      font-weight: 900;
+      margin: 0 0 13px;
+    }
+
+    .article-subtitle {
+      color: var(--article-muted);
+      font-size: 16px;
+      line-height: 2.2;
+      margin: 0;
+      max-width: 680px;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-top: 20px;
+      color: var(--article-muted);
+      font-size: 12px;
+    }
+
+    .article-meta span {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .meta-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--article-blue);
+    }
+
+    .article-content {
+      font-size: 15px;
+      line-height: 2.55;
+      color: var(--article-text);
+    }
+
+    .article-content p {
+      margin: 0 0 19px;
+      text-align: justify;
+    }
+
+    .article-content h2 {
+      color: var(--article-navy);
+      font-size: 25px;
+      line-height: 1.9;
+      font-weight: 900;
+      margin: 50px 0 17px;
+      padding-right: 15px;
+      border-right: 4px solid var(--article-blue);
+    }
+
+    .article-content h3 {
+      color: var(--article-violet);
+      font-size: 18px;
+      line-height: 2;
+      font-weight: 800;
+      margin: 30px 0 9px;
+    }
+
+    .article-content strong {
+      color: var(--article-navy);
+      font-weight: 800;
+    }
+
+    .article-content ul {
+      padding-right: 25px;
+      margin: 10px 0 25px;
+    }
+
+    .article-content li {
+      padding-right: 5px;
+      margin-bottom: 8px;
+    }
+
+    .article-content li::marker {
+      color: var(--article-violet);
+    }
+
+    .article-intro-quote {
+      background: linear-gradient(135deg, #EEF5FB, #F2F0FA);
+      border-radius: 16px;
+      padding: 22px 25px;
+      margin: 28px 0;
+      color: var(--article-navy);
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 2.3;
+      border-right: 4px solid var(--article-violet);
+    }
+
+    .article-note {
+      background: #EDF5FB;
+      border-right: 4px solid var(--article-blue);
+      border-radius: 13px;
+      padding: 20px 23px;
+      margin: 30px 0;
+      color: var(--article-navy);
+      line-height: 2.35;
+    }
+
+    .article-note strong {
+      color: var(--article-violet);
+    }
+
+    .article-highlight {
+      background: #F5F3FB;
+      border: 1px solid #E8E4F5;
+      border-radius: 15px;
+      padding: 22px 25px;
+      margin: 28px 0;
+      color: var(--article-navy);
+    }
+
+    .article-highlight-title {
+      display: block;
+      color: var(--article-violet);
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .technique {
+      position: relative;
+      background: #FBFCFF;
+      border: 1px solid var(--article-border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 22px 0;
+      overflow: hidden;
+    }
+
+    .technique-number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 35px;
+      height: 35px;
+      background: var(--article-blue);
+      color: var(--article-navy);
+      border-radius: 11px;
+      font-weight: 900;
+      margin-left: 9px;
+    }
+
+    .technique h3 {
+      display: inline;
+      color: var(--article-violet);
+      font-size: 18px;
+      margin: 0;
+    }
+
+    .technique p {
+      margin-top: 14px;
+      margin-bottom: 10px;
+    }
+
+    .technique-example {
+      background: white;
+      border-right: 3px solid var(--article-violet);
+      border-radius: 10px;
+      padding: 13px 17px;
+      color: var(--article-navy);
+      font-size: 14px;
+      line-height: 2.2;
+      margin-top: 14px;
+    }
+
+    .article-exercise {
+      position: relative;
+      overflow: hidden;
+      background: var(--article-navy);
+      color: white;
+      padding: 30px;
+      border-radius: 20px;
+      margin: 40px 0;
+    }
+
+    .article-exercise::after {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      border: 1px solid rgba(185, 221, 242, 0.25);
+      border-radius: 50%;
+      left: -75px;
+      bottom: -120px;
+    }
+
+    .article-exercise h2 {
+      color: white;
+      border: none;
+      padding: 0;
+      margin: 0 0 13px;
+      font-size: 24px;
+    }
+
+    .article-exercise p {
+      color: #E5EDF8;
+      text-align: right;
+    }
+
+    .article-exercise ol {
+      padding-right: 23px;
+      margin-bottom: 22px;
+      color: #F1F4FB;
+    }
+
+    .article-exercise li {
+      padding-right: 5px;
+      margin-bottom: 12px;
+    }
+
+    .exercise-example {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 18px 20px;
+      border-radius: 13px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .exercise-example p {
+      margin-bottom: 7px;
+    }
+
+    .exercise-example strong {
+      color: var(--article-blue);
+    }
+
+    .article-connection {
+      background: linear-gradient(135deg, #EAF4FB, #F0EDFA);
+      border: 1px solid #E5EAF4;
+      border-radius: 19px;
+      padding: 27px;
+      margin: 40px 0;
+    }
+
+    .article-connection h2 {
+      margin-top: 0;
+      border: none;
+      padding: 0;
+      color: var(--article-navy);
+    }
+
+    .article-connection-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--article-violet);
+      color: white;
+      padding: 12px 21px;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    .article-connection-link:hover {
+      background: var(--article-navy);
+      transform: translateY(-2px);
+    }
+
+    .article-sources {
+      border-top: 1px solid var(--article-border);
+      margin-top: 55px;
+      padding-top: 28px;
+    }
+
+    .article-sources h2 {
+      color: var(--article-navy);
+      font-size: 21px;
+      margin: 0 0 15px;
+      border: none;
+      padding: 0;
+    }
+
+    .article-sources p {
+      color: var(--article-muted);
+      font-size: 13px;
+      line-height: 2.2;
+    }
+
+    .article-sources ol {
+      padding-right: 22px;
+      font-size: 13px;
+      line-height: 2.2;
+    }
+
+    .article-sources li {
+      margin-bottom: 12px;
+      overflow-wrap: anywhere;
+    }
+
+    .article-sources a {
+      color: var(--article-violet);
+      transition: color 0.2s ease;
+    }
+
+    .article-sources a:hover {
+      color: var(--article-navy);
+      text-decoration: underline;
+    }
+
+    .article-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--article-violet);
+      font-size: 14px;
+      font-weight: 800;
+      margin-top: 35px;
+    }
+
+    .article-back:hover {
+      color: var(--article-navy);
+    }
+
+    @media (max-width: 750px) {
+      .article-container {
+        padding: 32px 28px 40px;
+      }
+
+      .article-page {
+        padding: 25px 0 55px;
+      }
+
+      .article-title {
+        font-size: 29px;
+      }
+
+      .article-subtitle {
+        font-size: 14px;
+      }
+
+      .article-content {
+        font-size: 14px;
+        line-height: 2.4;
+      }
+
+      .article-content h2 {
+        font-size: 21px;
+        margin-top: 38px;
+      }
+
+      .article-exercise {
+        padding: 23px;
+      }
+
+      .article-connection {
+        padding: 21px;
+      }
+
+    }
+
+    @media (max-width: 460px) {
+      .article-container {
+        width: 94%;
+        padding: 25px 19px 32px;
+        border-radius: 18px;
+      }
+
+      .article-meta {
+        flex-wrap: wrap;
+      }
+
+      .article-title {
+        font-size: 26px;
+      }
+
+      .technique {
+        padding: 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="index.html">خانه</a>
+        <a href="planner.html">برنامه‌ریز</a>
+        <a class="active" href="index.html#magazine">مجله</a>
+        <a href="index.html#algorithm">الگوریتم</a>
+      </nav>
+
+      <a class="header-cta" href="planner.html">برنامه‌ریز من <span>←</span></a>
+    </div>
+  </header>
+
+  <main class="article-page">
+    <article class="article-container">
+      <div class="article-breadcrumb">
+        <a href="index.html">صفحه اصلی</a>
+        <span>←</span>
+        <a href="index.html#magazine">مجله ره‌نما</a>
+        <span>←</span>
+        <span>ذهن و رفتار</span>
+      </div>
+
+      <header class="article-heading">
+        <span class="article-category">ذهن و رفتار</span>
+
+        <h1 class="article-title">
+          چرا شروع کردن را مدام به تعویق می‌اندازیم؟
+        </h1>
+
+        <p class="article-subtitle">
+          گاهی سخت‌ترین قسمت یک کار، انجام دادن آن نیست؛
+          همان لحظه‌ای است که باید بالاخره شروعش کنیم.
+        </p>
+
+        <div class="article-meta">
+          <span>
+            <span class="meta-dot"></span>
+            مطالعه: حدود ۸ دقیقه
+          </span>
+
+          <span>
+            <span class="meta-dot"></span>
+            مجله‌ی ره‌نما
+          </span>
+        </div>
+      </header>
+
+      <img
+        class="article-cover"
+        src="assets/article-procrastination.png"
+        alt="تصویر هنری و خیال‌انگیز درباره شروع کردن، زمان و مسیر پیشرفت">
+
+      <div class="article-content">
+        <p>
+          ساعت را نگاه می‌کنی. هنوز وقت داری. کتاب روی میز است،
+          دفترت آماده است و حتی می‌دانی باید از کدام صفحه شروع کنی.
+          اما به‌جای باز کردن کتاب، تصمیم می‌گیری اول یک ویدئو ببینی،
+          کمی اتاقت را مرتب کنی یا فقط پنج دقیقه استراحت کنی.
+        </p>
+
+        <p>
+          پنج دقیقه می‌گذرد، بعد ده دقیقه و شاید حتی یک ساعت.
+          کار اصلی هنوز همان‌جاست؛ فقط حالا احساس می‌کنی زمان کمتری
+          برای انجامش داری.
+        </p>
+
+        <div class="article-intro-quote">
+          چرا گاهی انجام کاری که می‌دانیم مهم است،
+          از انجام دادن کارهای کوچک و بی‌اهمیت سخت‌تر به نظر می‌رسد؟
+        </div>
+
+        <p>
+          این تجربه برای افراد زیادی آشناست و در روان‌شناسی
+          با مفهوم <strong>اهمال‌کاری (Procrastination)</strong>
+          بررسی می‌شود. اما اهمال‌کاری فقط به معنی عقب انداختن
+          یک کار نیست؛ موضوع اصلی این است که چرا با وجود تصمیم
+          به انجام آن، باز هم شروع را به زمان دیگری موکول می‌کنیم.
+        </p>
+
+        <h2>۱. اهمال‌کاری؛ مسئله فقط تنبلی نیست</h2>
+
+        <p>
+          وقتی کاری را عقب می‌اندازیم، ممکن است سریع خودمان را
+          تنبل یا بی‌اراده بدانیم. اما این قضاوت همیشه درست نیست.
+        </p>
+
+        <p>
+          گاهی یک کار برایمان مبهم، دشوار، خسته‌کننده یا حتی
+          نگران‌کننده است. فکر کردن به آن احساس ناخوشایندی ایجاد
+          می‌کند و ذهن ما ترجیح می‌دهد فعلاً از آن فاصله بگیرد.
+        </p>
+
+        <p>
+          مثلاً حل یک مسئله‌ی پیچیده ممکن است احساس سردرگمی ایجاد کند.
+          در مقابل، چک کردن پیام‌ها یا دیدن یک ویدئو فعالیتی ساده‌تر
+          و لذت‌بخش‌تر به نظر می‌رسد.
+        </p>
+
+        <p>
+          بنابراین ممکن است به‌جای انتخاب کاری که در بلندمدت
+          برایمان مفیدتر است، کاری را انتخاب کنیم که در همان لحظه
+          حالمان را بهتر می‌کند.
+        </p>
+
+        <div class="article-note">
+          <strong>یک نکته‌ی مهم:</strong>
+          عقب انداختن هر کاری الزاماً اهمال‌کاری نیست.
+          گاهی استراحت، تغییر برنامه یا جابه‌جایی زمان انجام کار
+          تصمیمی منطقی است. مسئله زمانی ایجاد می‌شود که مرتب کاری
+          را به تعویق می‌اندازیم، با اینکه می‌دانیم این تأخیر
+          به ضررمان تمام می‌شود.
+        </div>
+
+        <h2>۲. چه چیزی جلوی شروع کردن را می‌گیرد؟</h2>
+
+        <p>
+          قبل از اینکه دنبال راه‌حل بگردیم، بهتر است بفهمیم
+          دقیقاً چه چیزی شروع کار را دشوار کرده است.
+          چون همه‌ی تأخیرها یک علت ندارند.
+        </p>
+
+        <h3>کار بیش از حد بزرگ به نظر می‌رسد</h3>
+
+        <p>
+          تصور کن در فهرست کارهایت نوشته‌ای:
+          «برای امتحان علوم آماده شوم».
+          این جمله هدف را مشخص می‌کند، اما هنوز معلوم نیست
+          اولین اقدام چیست.
+        </p>
+
+        <p>
+          وقتی یک کار بزرگ و نامشخص باشد، ممکن است ذهنمان
+          تمام مراحل آن را یک‌جا تصور کند؛ همین موضوع
+          شروع کردن را دشوارتر می‌کند.
+        </p>
+
+        <h3>نمی‌خواهیم احساس ناخوشایند آن را تجربه کنیم</h3>
+
+        <p>
+          شاید از اشتباه کردن می‌ترسیم، شاید یک درس برایمان
+          خسته‌کننده است یا از اینکه مسئله‌ای را متوجه نشویم
+          ناراحت می‌شویم.
+        </p>
+
+        <p>
+          در این شرایط، عقب انداختن کار می‌تواند برای مدت کوتاهی
+          ما را از آن احساس دور کند؛ اما خود مسئله حل نمی‌شود.
+        </p>
+
+        <h3>منتظر شرایط ایده‌آل می‌مانیم</h3>
+
+        <p>
+          گاهی با خودمان می‌گوییم وقتی کاملاً آماده بودم،
+          وقتی حوصله داشتم یا وقتی همه‌چیز مرتب شد شروع می‌کنم.
+        </p>
+
+        <p>
+          اما شرایط ایده‌آل همیشه از راه نمی‌رسد.
+          ممکن است منتظر انگیزه بمانیم، درحالی‌که خودِ شروع کردن
+          می‌تواند به ایجاد انگیزه و ادامه دادن کمک کند.
+        </p>
+
+        <h3>محیط اطرافمان پر از دعوت به حواس‌پرتی است</h3>
+
+        <p>
+          اعلان‌ها، پیام‌ها، شبکه‌های اجتماعی و حتی وسایل روی میز
+          می‌توانند توجه ما را از کاری که قصد انجامش را داریم
+          منحرف کنند.
+        </p>
+
+        <p>
+          اگر هر لحظه یک فعالیت جذاب‌تر در دسترس باشد،
+          حفظ مسیر اصلی به تلاش بیشتری نیاز پیدا می‌کند.
+        </p>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/procrastination-causes.png"
+            alt="تصویری نقاشی‌شده از ساعت، کتاب و مسیرهای پیچیده به‌عنوان نماد موانع شروع">
+
+          <figcaption>
+            گاهی مانع اصلی، خودِ کار نیست؛ احساسی است که پیش از شروع آن تجربه می‌کنیم.
+          </figcaption>
+        </figure>
+
+        <h2>۳. پنج تکنیک برای شکستن قفل شروع</h2>
+
+        <p>
+          حالا که دلایل احتمالی را می‌شناسیم، می‌توانیم
+          به‌جای سرزنش کردن خودمان، از روش‌هایی استفاده کنیم
+          که شروع کردن را ساده‌تر می‌کنند.
+        </p>
+
+        <div class="technique">
+          <span class="technique-number">۱</span>
+          <h3>تکنیک کوچک‌ترین قدم</h3>
+
+          <p>
+            کار بزرگ را آن‌قدر کوچک کن که شروع کردنش دشوار نباشد.
+            هدف این نیست که در همان لحظه تمام کار را تمام کنی؛
+            فقط باید اولین اقدام روشن را پیدا کنی.
+          </p>
+
+          <p>
+            به‌جای «کل فصل ریاضی را بخوانم»، بنویس:
+            «کتاب را باز کنم و مثال اول را بخوانم».
+          </p>
+
+          <div class="technique-example">
+            <strong>نمونه:</strong>
+            <br>
+            کار بزرگ: آماده شدن برای امتحان علوم
+            <br>
+            قدم کوچک: باز کردن جزوه و خواندن عنوان‌های درس اول
+          </div>
+        </div>
+
+        <div class="technique">
+          <span class="technique-number">۲</span>
+          <h3>قانون پنج دقیقه‌ی شروع</h3>
+
+          <p>
+            با خودت قرار بگذار فقط پنج دقیقه روی کار تمرکز کنی.
+            لازم نیست از قبل تصمیم بگیری که ساعت‌ها ادامه بدهی.
+          </p>
+
+          <p>
+            پنج دقیقه را به انجام واقعی کار اختصاص بده؛
+            نه آماده‌سازی بی‌پایان برای آن.
+          </p>
+
+          <div class="technique-example">
+            <strong>نمونه:</strong>
+            <br>
+            «فقط پنج دقیقه تمرین‌های ریاضی را بررسی می‌کنم
+            و سؤال اول را شروع می‌کنم.»
+          </div>
+
+          <p>
+            بعد از پنج دقیقه می‌توانی تصمیم بگیری ادامه بدهی
+            یا به استراحت نیاز داری. نکته این است که مانع
+            شروع را کوچک کرده‌ای.
+          </p>
+        </div>
+
+        <div class="technique">
+          <span class="technique-number">۳</span>
+          <h3>برنامه‌ی «اگر... آنگاه...»</h3>
+
+          <p>
+            به‌جای یک تصمیم کلی، یک موقعیت مشخص را به یک اقدام
+            مشخص وصل کن. این روش کمک می‌کند در لحظه‌ی شروع
+            کمتر درگیر تصمیم‌گیری شوی.
+          </p>
+
+          <div class="technique-example">
+            <strong>فرمول:</strong>
+            <br>
+            اگر [یک موقعیت مشخص] اتفاق افتاد،
+            آنگاه [یک اقدام مشخص] را انجام می‌دهم.
+            <br><br>
+            <strong>مثال:</strong>
+            <br>
+            اگر ساعت پنج شد و پشت میز نشستم،
+            آنگاه دو تمرین اول ریاضی را حل می‌کنم.
+          </div>
+        </div>
+
+        <div class="technique">
+          <span class="technique-number">۴</span>
+          <h3>نام‌گذاری مانع</h3>
+
+          <p>
+            وقتی متوجه شدی داری از یک کار فرار می‌کنی،
+            به‌جای اینکه فقط بگویی «حوصله ندارم»،
+            دقیق‌تر فکر کن.
+          </p>
+
+          <p>
+            آیا کار برایت مبهم است؟ از سختی آن می‌ترسی؟
+            خسته‌ای؟ یا چیزی در محیط حواست را پرت می‌کند؟
+          </p>
+
+          <div class="technique-example">
+            <strong>مثال:</strong>
+            <br>
+            مانع: نمی‌دانم این مسئله را چطور حل کنم.
+            <br>
+            اقدام: صورت سؤال را دوباره بخوانم و داده‌های آن را مشخص کنم.
+          </div>
+
+          <p>
+            وقتی مانع را دقیق نام‌گذاری می‌کنی،
+            راحت‌تر می‌توانی برای همان مانع راه‌حل پیدا کنی.
+          </p>
+        </div>
+
+        <div class="technique">
+          <span class="technique-number">۵</span>
+          <h3>محیط را به نفع خودت تغییر بده</h3>
+
+          <p>
+            همیشه لازم نیست برای مقاومت در برابر حواس‌پرتی
+            انرژی زیادی صرف کنی. گاهی بهتر است خودِ محیط را
+            تغییر بدهی.
+          </p>
+
+          <ul>
+            <li>وسایل لازم را قبل از شروع آماده کن.</li>
+            <li>اعلان‌های غیرضروری را خاموش کن.</li>
+            <li>فقط کتاب و وسایل مربوط به همان کار را روی میز بگذار.</li>
+            <li>برای استراحت هم زمان مشخصی در نظر بگیر.</li>
+          </ul>
+
+          <div class="technique-example">
+            <strong>اصل ساده:</strong>
+            <br>
+            شروع کار را آسان‌تر و حواس‌پرتی را دشوارتر کن.
+          </div>
+        </div>
+
+        <figure class="article-figure">
+          <img
+            class="article-image"
+            src="assets/procrastination-first-step.png"
+            alt="کتابی گشوده که به مسیری روشن و پله‌پله در منظره‌ای خیال‌انگیز تبدیل شده است">
+
+          <figcaption>
+            لازم نیست تمام مسیر را یک‌جا طی کنی؛ قدم بعدی کافی است.
+          </figcaption>
+        </figure>
+
+        <h2>۴. تمرین عملی: از تعویق تا اقدام</h2>
+
+        <p>
+          این بار به‌جای خواندن یک فهرست طولانی از راهکارها،
+          یکی از کارهایی را انتخاب کن که مدتی است عقب انداخته‌ای.
+          سپس این چهار مرحله را انجام بده.
+        </p>
+
+        <div class="article-exercise">
+          <h2>چالش پیدا کردن اولین قدم</h2>
+
+          <p>
+            یک کار واقعی انتخاب کن و به این سؤال‌ها پاسخ بده:
+          </p>
+
+          <ol>
+            <li>دقیقاً چه کاری را عقب انداخته‌ام؟</li>
+            <li>چه چیزی شروع آن را برایم سخت کرده است؟</li>
+            <li>کوچک‌ترین اقدام ممکن برای شروع چیست؟</li>
+            <li>چه زمانی و در چه موقعیتی آن را انجام می‌دهم؟</li>
+          </ol>
+
+          <div class="exercise-example">
+            <p><strong>یک نمونه:</strong></p>
+            <p>کار اصلی: مطالعه‌ی فصل دوم علوم</p>
+            <p>مانع: حجم فصل زیاد به نظر می‌رسد.</p>
+            <p>قدم اول: خواندن دو صفحه‌ی ابتدایی</p>
+            <p>قرار شروع: بعد از آماده کردن میز، ساعت پنج</p>
+          </div>
+        </div>
+
+        <h2>۵. چطور دوباره به مسیر برگردیم؟</h2>
+
+        <p>
+          ممکن است یک روز برنامه‌ات را انجام ندهی.
+          شاید حواست پرت شود یا کاری بیشتر از زمانی که انتظار داشتی
+          طول بکشد. این اتفاق به معنی شکست کامل برنامه نیست.
+        </p>
+
+        <p>
+          به‌جای اینکه به خاطر یک تأخیر، باقی روز را هم رها کنی،
+          دوباره از خودت بپرس:
+          «الان کوچک‌ترین قدم مفیدی که می‌توانم بردارم چیست؟»
+        </p>
+
+        <p>
+          همچنین بهتر است کارهای انجام‌شده را ثبت کنی.
+          دیدن پیشرفت، تصویر دقیق‌تری از وضعیتت می‌دهد
+          و کمک می‌کند فقط روی فهرست کارهای باقی‌مانده تمرکز نکنی.
+        </p>
+
+        <div class="article-highlight">
+          <span class="article-highlight-title">یادت باشد</span>
+          برنامه‌ی خوب برنامه‌ای نیست که هیچ‌وقت به هم نخورد؛
+          برنامه‌ای است که بعد از به‌هم‌خوردن هم بتوانی به آن برگردی.
+        </div>
+
+        <section class="article-connection">
+          <h2>ره‌نما؛ قدم بعدی را پیدا کن</h2>
+
+          <p>
+            وقتی چند کار مختلف هم‌زمان در ذهنت هستند،
+            ممکن است انتخاب نقطه‌ی شروع دشوار شود.
+            نوشتن کارها کمک می‌کند آن‌ها را واضح‌تر ببینی
+            و برای هرکدام قدم بعدی مشخصی در نظر بگیری.
+          </p>
+
+          <p>
+            در برنامه‌ریز ره‌نما می‌توانی فعالیت‌هایت را ثبت کنی،
+            میزان اهمیت و زمان تقریبی هرکدام را مشخص کنی
+            و فهرستی مرتب از کارهایت داشته باشی.
+          </p>
+
+          <p>
+            قرار نیست همه‌چیز را یک‌باره انجام بدهی؛
+            کافی است کار بعدی را انتخاب کنی و مسیر را پیش ببری.
+          </p>
+
+          <a href="planner.html" class="article-connection-link">
+            رفتن به برنامه‌ریز ره‌نما
+            <span>←</span>
+          </a>
+        </section>
+
+        <h2>شروع، همیشه به انگیزه نیاز ندارد</h2>
+
+        <p>
+          گاهی منتظریم تا انگیزه از راه برسد و بعد کار را آغاز کنیم.
+          اما همیشه نمی‌توانیم زمان رسیدن انگیزه را پیش‌بینی کنیم.
+          چیزی که در اختیار ماست، ساده‌تر کردن اولین اقدام است.
+        </p>
+
+        <p>
+          اگر کاری بزرگ است، آن را تقسیم کن.
+          اگر مبهم است، قدم بعدی را مشخص کن.
+          اگر حواست پرت می‌شود، محیطت را تغییر بده.
+          و اگر از اشتباه کردن می‌ترسی، اجازه بده اولین تلاش
+          فقط یک شروع ساده باشد.
+        </p>
+
+        <div class="article-intro-quote">
+          لازم نیست از همان ابتدا آماده‌ی فتح تمام مسیر باشی؛
+          گاهی شجاعانه‌ترین کار، برداشتن همان قدم اول است.
+        </div>
+
+        <section class="article-sources">
+          <h2>منابع و مطالعه‌ی بیشتر</h2>
+
+          <p>
+            برای تدوین این مقاله از پژوهش‌ها و مرورهای علمی
+            درباره‌ی اهمال‌کاری، نقش احساسات و راهکارهای رفتاری
+            استفاده شده است.
+          </p>
+
+          <ol>
+            <li>
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9669985/"
+                target="_blank"
+                rel="noopener noreferrer">
+                The ABC of Academic Procrastination: Functional Analysis of a Detrimental Habit (2022)
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10049005/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Procrastination and Stress: A Conceptual Review of Why Context Matters (2023)
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://doi.org/10.1016/J.IJER.2023.102228"
+                target="_blank"
+                rel="noopener noreferrer">
+                Interventions to Reduce Academic Procrastination: A Systematic Review (2023)
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.nature.com/articles/s44159-024-00341-w"
+                target="_blank"
+                rel="noopener noreferrer">
+                Mutual Implications of Procrastination Research in Adults and Children for Theory and Intervention (2024)
+              </a>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <a href="index.html#magazine" class="article-back">
+        <span>←</span>
+        بازگشت به مجله‌ی ره‌نما
+      </a>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
+        <span class="brand-mark">
+          <img src="assets/logo.png" alt="لوگوی ره‌نما">
+        </span>
+        <span class="brand-name">ره‌نما</span>
+      </a>
+
+      <p>هر کار، یک مسیر دارد.</p>
+
+      <div class="footer-links">
+        <a href="index.html">صفحه اصلی</a>
+        <a href="index.html#magazine">مجله</a>
+        <a href="planner.html">برنامه‌ریز</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

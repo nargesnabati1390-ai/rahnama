@@ -1,0 +1,49 @@
+/* Extra planner styles — style.css remains unchanged */
+
+.planner-tip {
+  margin: 10px 0 0;
+  color: #8791A4;
+  font-size: 11px;
+  line-height: 2.1;
+}
+
+.planner-page .task-actions button {
+  transition: background .2s ease, transform .2s ease;
+}
+
+.planner-page .task-actions button:hover {
+  transform: translateY(-2px);
+}
+
+.planner-page .task-status:focus-visible,
+.planner-page .task-actions button:focus-visible,
+.planner-page .form-submit:focus-visible {
+  outline: 3px solid rgba(119, 117, 185, .25);
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  .planner-page .planner-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-page .planner-welcome {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 520px) {
+  .planner-page .planner-panel {
+    padding: 19px;
+  }
+
+  .planner-page .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-page .footer-inner {
+    flex-wrap: wrap;
+    padding-block: 20px;
+  }
+}
