@@ -922,11 +922,6 @@ button, input, select {
   gap: 22px;
 }
 
-.brand-mark {
-  width: 70px;
-  height: 70px;
-}
-
 .brand-name {
   font-size: 17px;
 }
@@ -1507,11 +1502,6 @@ button, input, select {
   .header-cta {
     padding: 8px 12px;
     font-size: 10px;
-  }
-
-  .brand-mark {
-    width: 38px;
-    height: 38px;
   }
 
   .hero-section {
