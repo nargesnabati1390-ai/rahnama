@@ -3,188 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="برنامه‌ریز ره‌نما؛ کارهایت را ثبت کن و مسیر انجامشان را روشن‌تر ببین.">
-  <title>برنامه‌ریز | ره‌نما</title>
-
+  <meta name="description" content="برنامه‌ریز آنلاین ره‌نما برای ثبت کارهای روزانه، تعیین اولویت و زمان تقریبی و پیگیری پیشرفت کارها.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#263B66">
+  <link rel="canonical" href="https://nargesnabati1390-ai.github.io/rahnama/planner.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="ره‌نما">
+  <meta property="og:title" content="برنامه‌ریز آنلاین و مدیریت کارهای روزانه | ره‌نما">
+  <meta property="og:description" content="کارهای روزانه‌ات را ثبت کن، اولویت و زمان مشخص کن و میزان پیشرفتت را ببین.">
+  <meta property="og:url" content="https://nargesnabati1390-ai.github.io/rahnama/planner.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="برنامه‌ریز آنلاین | ره‌نما">
+  <meta name="twitter:description" content="ثبت کارها، تعیین اولویت و پیگیری پیشرفت با برنامه‌ریز ره‌نما.">
+  <title>برنامه‌ریز آنلاین و مدیریت کارهای روزانه | ره‌نما</title>
   <link rel="icon" href="assets/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="planner-extra.css">
 </head>
-
 <body class="planner-page">
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="صفحه اصلی ره‌نما">
-        <span class="brand-mark"><img src="assets/logo.png" alt="لوگوی ره‌نما"></span>
-        <span class="brand-name">ره‌نما</span>
-      </a>
-
-      <nav class="main-nav" aria-label="منوی اصلی">
-        <a href="index.html">خانه</a>
-        <a class="active" href="planner.html">برنامه‌ریز</a>
-        <a href="index.html#magazine">مجله</a>
-        <a href="index.html#algorithm">الگوریتم</a>
-        <a href="index.html#about">درباره ره‌نما</a>
-      </nav>
-
-      <a class="header-cta" href="index.html">بازگشت به خانه <span>←</span></a>
-    </div>
-  </header>
-
-  <main class="planner-main">
-    <div class="container">
-
-      <section class="planner-welcome">
-        <div>
-          <span class="section-kicker">فضای برنامه‌ریز ره‌نما</span>
-          <h1>کارهایت را به مسیر تبدیل کن.</h1>
-          <p>کارها را ثبت کن، اولویت بده و قدم‌به‌قدم پیش برو.</p>
-        </div>
-
-        <div class="today-stamp">
-          <span>امروز</span>
-          <strong id="today-date">---</strong>
-          <i>✳</i>
-        </div>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html" aria-label="صفحه اصلی ره‌نما"><span class="brand-mark"><img src="assets/logo.png" alt="لوگوی ره‌نما"></span><span class="brand-name">ره‌نما</span></a>
+    <nav class="main-nav" aria-label="منوی اصلی"><a href="index.html">خانه</a><a class="active" href="planner.html">برنامه‌ریز</a><a href="index.html#magazine">مجله</a><a href="index.html#algorithm">الگوریتم</a><a href="index.html#about">درباره ره‌نما</a></nav>
+    <a class="header-cta" href="index.html">بازگشت به خانه <span>←</span></a>
+  </div></header>
+  <main class="planner-main"><div class="container">
+    <section class="planner-welcome"><div><span class="section-kicker">فضای برنامه‌ریز ره‌نما</span><h1>برنامه‌ریزی روزانه و مدیریت کارها</h1><p>کارها را ثبت کن، اولویت بده و قدم‌به‌قدم پیش برو.</p></div><div class="today-stamp"><span>امروز</span><strong id="today-date">---</strong><i>✳</i></div></section>
+    <div class="planner-layout"><div class="planner-main-column">
+      <section class="planner-panel"><div class="panel-heading"><div><span class="panel-kicker">شروع یک کار تازه</span><h2>افزودن کار</h2></div><span class="panel-plus">＋</span></div>
+        <form class="task-form" id="task-form"><label for="task-title">عنوان کار<input type="text" id="task-title" placeholder="مثلاً: حل تمرین‌های ریاضی" maxlength="100" required></label>
+          <div class="form-row"><label for="task-category">دسته‌بندی<select id="task-category" required><option value="درس">درس</option><option value="مدرسه">مدرسه</option><option value="شخصی">شخصی</option><option value="متفرقه">متفرقه</option></select></label><label for="task-priority">میزان اهمیت<select id="task-priority" required><option value="high">زیاد</option><option value="medium" selected>متوسط</option><option value="low">کم</option></select></label></div>
+          <label for="task-duration">زمان تقریبی<select id="task-duration" required><option value="15">۱۵ دقیقه</option><option value="30" selected>۳۰ دقیقه</option><option value="45">۴۵ دقیقه</option><option value="60">۱ ساعت</option><option value="90">۱ ساعت و نیم</option><option value="120">۲ ساعت</option></select></label>
+          <button class="button button-primary form-submit" type="submit">افزودن به فهرست <span>＋</span></button><p class="form-hint">بعد از ثبت، می‌توانی کار را انجام‌شده علامت بزنی یا حذفش کنی.</p>
+        </form>
       </section>
-
-      <div class="planner-layout">
-
-        <div class="planner-main-column">
-
-          <section class="planner-panel">
-            <div class="panel-heading">
-              <div>
-                <span class="panel-kicker">شروع یک کار تازه</span>
-                <h2>افزودن کار</h2>
-              </div>
-              <span class="panel-plus">＋</span>
-            </div>
-
-            <form class="task-form" id="task-form">
-              <label for="task-title">
-                عنوان کار
-                <input
-                  type="text"
-                  id="task-title"
-                  placeholder="مثلاً: حل تمرین‌های ریاضی"
-                  maxlength="100"
-                  required
-                >
-              </label>
-
-              <div class="form-row">
-                <label for="task-category">
-                  دسته‌بندی
-                  <select id="task-category" required>
-                    <option value="درس">درس</option>
-                    <option value="مدرسه">مدرسه</option>
-                    <option value="شخصی">شخصی</option>
-                    <option value="متفرقه">متفرقه</option>
-                  </select>
-                </label>
-
-                <label for="task-priority">
-                  میزان اهمیت
-                  <select id="task-priority" required>
-                    <option value="high">زیاد</option>
-                    <option value="medium" selected>متوسط</option>
-                    <option value="low">کم</option>
-                  </select>
-                </label>
-              </div>
-
-              <label for="task-duration">
-                زمان تقریبی
-                <select id="task-duration" required>
-                  <option value="15">۱۵ دقیقه</option>
-                  <option value="30" selected>۳۰ دقیقه</option>
-                  <option value="45">۴۵ دقیقه</option>
-                  <option value="60">۱ ساعت</option>
-                  <option value="90">۱ ساعت و نیم</option>
-                  <option value="120">۲ ساعت</option>
-                </select>
-              </label>
-
-              <button class="button button-primary form-submit" type="submit">
-                افزودن به فهرست <span>＋</span>
-              </button>
-
-              <p class="form-hint">بعد از ثبت، می‌توانی کار را انجام‌شده علامت بزنی یا حذفش کنی.</p>
-            </form>
-          </section>
-
-          <section class="planner-panel">
-            <div class="panel-heading">
-              <div>
-                <span class="panel-kicker">فهرست شخصی تو</span>
-                <h2>کارهای من</h2>
-              </div>
-              <span class="task-count" id="task-count">۰ کار</span>
-            </div>
-
-            <div class="task-list" id="task-list" aria-live="polite"></div>
-          </section>
-
-        </div>
-
-        <aside class="planner-side-column">
-
-          <section class="planner-panel progress-panel">
-            <span class="panel-kicker">گزارش پیشرفت</span>
-            <h2>وضعیت کارها</h2>
-
-            <div class="progress-number" id="progress-number">
-              ۰<span>/۰</span>
-            </div>
-
-            <p id="progress-text">هنوز کاری ثبت نکرده‌ای.</p>
-
-            <div class="progress-track">
-              <span id="progress-bar"></span>
-            </div>
-
-            <div class="progress-foot">
-              <span>میزان پیشرفت</span>
-              <strong id="progress-percent">۰٪</strong>
-            </div>
-          </section>
-
-          <section class="planner-panel">
-            <span class="panel-kicker">یادآوری ره‌نما</span>
-            <h2>از یک قدم شروع کن.</h2>
-            <p class="planner-tip">
-              لازم نیست همه‌ی کارها را یک‌باره انجام بدهی. یک کار را انتخاب کن،
-              زمانش را مشخص کن و فقط شروع کن.
-            </p>
-          </section>
-
-        </aside>
-      </div>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand footer-brand" href="index.html">
-        <span class="brand-mark"><img src="assets/logo.png" alt="لوگوی ره‌نما"></span>
-        <span class="brand-name">ره‌نما</span>
-      </a>
-      <p>هر کار، یک مسیر دارد.</p>
-      <div class="footer-links">
-        <a href="planner.html">برنامه‌ریز</a>
-        <a href="index.html#magazine">مجله</a>
-        <a href="index.html#about">درباره</a>
-      </div>
-      <span class="copyright">© ره‌نما</span>
-    </div>
-  </footer>
-
+      <section class="planner-panel"><div class="panel-heading"><div><span class="panel-kicker">فهرست شخصی تو</span><h2>کارهای من</h2></div><span class="task-count" id="task-count">۰ کار</span></div><div class="task-list" id="task-list" aria-live="polite"></div></section>
+    </div><aside class="planner-side-column">
+      <section class="planner-panel progress-panel"><span class="panel-kicker">گزارش پیشرفت</span><h2>وضعیت کارها</h2><div class="progress-number" id="progress-number">۰<span>/۰</span></div><p id="progress-text">هنوز کاری ثبت نکرده‌ای.</p><div class="progress-track"><span id="progress-bar"></span></div><div class="progress-foot"><span>میزان پیشرفت</span><strong id="progress-percent">۰٪</strong></div></section>
+      <section class="planner-panel"><span class="panel-kicker">یادآوری ره‌نما</span><h2>از یک قدم شروع کن.</h2><p class="planner-tip">لازم نیست همه‌ی کارها را یک‌باره انجام بدهی. یک کار را انتخاب کن، زمانش را مشخص کن و فقط شروع کن.</p></section>
+    </aside></div>
+  </div></main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><img src="assets/logo.png" alt="لوگوی ره‌نما"></span><span class="brand-name">ره‌نما</span></a><p>هر کار، یک مسیر دارد.</p><div class="footer-links"><a href="planner.html">برنامه‌ریز</a><a href="index.html#magazine">مجله</a><a href="index.html#about">درباره</a></div><span class="copyright">© ره‌نما</span></div></footer>
   <script src="script.js"></script>
-</body>
-</html>
+</body></html>
